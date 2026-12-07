@@ -4,6 +4,8 @@
 
 At Architecture Center Houston, skateable structures, models, photographs, and historical material explored how skaters read and use urban space. The ramp fabrication studies connect the exhibition layout with the geometry of objects people could ride.
 
+![Skateable ramp installed in the Architecture Center Houston gallery.](images/kinetics-gallery-ramp.webp)
+
 The exhibition page documents the installation, fabrication drawings, and the ramps’ subsequent placement at The ’Burg. [Architecture Center Houston exhibition](https://architecturehouston.org/arch-exhibits/kinetics-of-urban-movement-skateboarding-and-cityscapes/) · [Related Urban Dynamics study](https://github.com/rodrigoagallardo008/urban-dynamics)
 
 ## Turning a footprint into a skateable form
