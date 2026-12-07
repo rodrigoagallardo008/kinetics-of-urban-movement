@@ -22,3 +22,9 @@ This September 2024 exhibition study extrudes planar regions. The area of each r
 The `Custom Preview` component displays the extrusion. This is an early form study from the exhibition proposal.
 
 **Credits** · Rodrigo Gallardo, exhibition design and co-curation. Shane Yee and Bobby King, co-curators. Andrea Sáenz Barela, graphic design and visual identity. Estefan Obasi, exhibition photography and film. Hive ASMBLD, concrete printing and fabrication.
+
+## Ramp fabrication
+
+The exhibition ramps were concrete prints fabricated with Hive ASMBLD. The Grasshopper definition in this repository studies the obstacle forms. The exhibition page shows the finished ramps in the gallery and documents their later placement at The ’Burg.
+
+[Sheet A-1.01](drawings/A-1.01.pdf) and [sheet A-1.02](drawings/A-1.02.pdf) are Rodrigo Gallardo’s April 10, 2026 review drawings. Each sheet gives an isometric, elevation, plan, and 4 × 8 sheet layout. Both were issued for review.
